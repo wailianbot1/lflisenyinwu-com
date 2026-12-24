@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI少女黑屏怎么办？打开黑屏卡住、黑屏有声音与一打开就黑屏的排查顺序</title>
+<meta name="description" content="AI少女黑屏怎么办？打开黑屏卡住、黑屏有声音与一打开就黑屏的排查顺序">
+<link rel="canonical" href="https://wailianbot1.github.io/lflisenyinwu-com/lflisenyinwu-ai-shoujo-heiping.html">
+<meta name="robots" content="index, follow">
+<style>body{margin:0 auto;max-width:820px;padding:16px;background:#f6f8fb;color:#222;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75}a{color:#1f5fbf}</style>
+</head>
+<body>
+<p><a href="https://wailianbot1.github.io/lflisenyinwu-com/">资料笔记</a></p>
+<h1>AI少女黑屏怎么办？打开黑屏卡住、黑屏有声音与一打开就黑屏的排查顺序</h1>
+<p>搜索「ai少女黑屏怎么办」「ai少女黑屏怎么解决」「ai少女打开黑屏卡住」「ai少女黑屏有声音」「ai少女一打开就黑屏啊」「ai少女黑屏进不去」的玩家，大多是双击启动后窗口一片黑，或者先出现黑屏再卡住不动。黑屏的原因比较分散，可能和显示设置、显卡驱动、运行库、路径或 MOD 有关。本文按「先记录现象，再从设置到文件逐层排查」的顺序，整理一套适用于 Windows 电脑端 AI少女整合版的处理思路。</p>
+<p>先说明两点：本文仅为 PC 端启动问题的排障经验整理，与 ILLUSION、ILLGAMES 无隶属关系；AI少女及各类整合版仅 PC、无手机版，下文的设置、目录与快捷键都针对 Windows 电脑。</p>
+<p>如果黑屏之外还伴随打不开、闪退或无限加载，可以先看 <a href="https://lflisenyinwu.com/guide/ai-shoujo-dabukai/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=lflisen-20261224">AI少女打不开、闪退、黑屏、无限加载怎么办：八步排查</a>；同类的 Honey Select 白屏、黑屏问题可对照 <a href="https://lflisenyinwu.com/honey-select/baiping/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=lflisen-20261224">Honey Select 白屏、黑屏、打不开排查</a>。其他作品资料可以从 <a href="https://lflisenyinwu.com/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=lflisen-20261224">i社游戏情报局首页</a> 进入。</p>
+<h2>一、先记录黑屏出现的时机</h2>
+<p>排查前先观察黑屏发生在哪一步，不同阶段对应的原因差别很大：</p>
+<ol><li><strong>双击后窗口黑屏，但能听到声音或背景音乐</strong>：游戏进程其实已经在运行，多半是分辨率、全屏模式或显卡输出的问题。</li><li><strong>黑屏后一直卡住，没有任何声音</strong>：可能卡在加载资源阶段，常见于路径、运行库缺失或 MOD 冲突。</li><li><strong>进入标题画面前黑屏，过一会儿又恢复</strong>：首次启动需要生成配置和缓存，等待时间较长，不一定是故障。</li><li><strong>玩了一段时间后才黑屏</strong>：多与显卡驱动、温度或显存占用有关，也可能是某个场景加载了大量 MOD。</li></ol>
+<h2>二、黑屏有声音时优先检查显示设置</h2>
+<p>如果黑屏但有声音，可以先尝试下面几项：</p>
+<ul><li><strong>切换窗口模式</strong>：尝试按 Alt + Enter 在全屏和窗口之间切换，有时能让画面重新输出。</li><li><strong>检查分辨率</strong>：如果之前改过分辨率，或者换了显示器，游戏可能记住了一个当前显示器不支持的分辨率。可以在游戏目录的配置文件里把分辨率改回常见值，或者删除配置让游戏重新生成。</li><li><strong>关闭多余显示器输出</strong>：连接多台显示器或使用投屏时，游戏窗口可能输出到了另一块屏幕，可以先只保留主显示器测试。</li><li><strong>更新或回退显卡驱动</strong>：驱动过旧或刚更新后出现异常，都可能导致黑屏。可以安装显卡厂商提供的稳定版驱动后再试。</li></ul>
+<h2>三、黑屏卡住、没有声音时检查文件与环境</h2>
+<p>如果黑屏后一直卡住且没有声音，建议按下面顺序检查：</p>
+<ol><li><strong>确认解压完整</strong>：整合版体积较大，解压中断会导致部分资源缺失。可以重新解压一次，并确认解压后的文件夹大小与说明一致。</li><li><strong>检查路径</strong>：游戏放在中文路径、桌面或系统保护目录时，可能出现读取失败。建议移动到非系统盘的纯英文路径，例如 D:\Games\AI。</li><li><strong>补齐运行库</strong>：缺少 Visual C++ 运行库或 DirectX 组件时，游戏可能在初始化阶段黑屏。可以安装微软提供的常用运行库后再启动。</li><li><strong>以管理员身份运行</strong>：权限不足时，游戏可能无法写入配置或读取部分文件。</li><li><strong>检查杀毒软件</strong>：安全软件可能误删或隔离了游戏文件、插件文件。可以查看隔离区，确认文件完整。</li></ol>
+<h2>四、MOD 与插件导致的黑屏</h2>
+<p>装了 MOD 之后才出现黑屏，问题多半出在插件或 MOD 本身：</p>
+<ul><li><strong>插件版本不匹配</strong>：BepInEx 或相关插件版本与整合版不对应时，可能在启动阶段卡住。</li><li><strong>MOD 冲突</strong>：多个修改同一内容的 MOD 同时加载，可能导致资源加载失败。</li><li><strong>MOD 放错文件夹</strong>：plugins 与 mods 文件夹用途不同，放错位置可能引起异常。</li></ul>
+<p>可以把新加入的 MOD 暂时移出游戏目录再启动；如果黑屏消失，再逐个放回，找出引起问题的文件。具体的插件安装位置和冲突排查方法，可以参考 <a href="https://lflisenyinwu.com/guide/bepinex/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=lflisen-20261224">i社 MOD 怎么装、BepInEx 是什么：插件安装与冲突排查</a>。如果黑屏发生在读取人物卡之后，也可以对照 <a href="https://lflisenyinwu.com/guide/renwuka/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=lflisen-20261224">i社人物卡放哪里：人物卡路径对照</a> 检查人物卡依赖的 MOD 是否齐全。</p>
+<h2>五、电脑配置与画质设置</h2>
+<p>配置偏低的电脑在加载高画质资源时，可能出现长时间黑屏或卡顿。可以先把画质、阴影、抗锯齿等选项调低，再逐步提高。不同作品在低配、中配、高配电脑上的显卡、内存与硬盘建议，可以参考 <a href="https://lflisenyinwu.com/ranking/peizhi/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=lflisen-20261224">i社游戏配置要求对照</a>。另外，确保硬盘剩余空间充足，避免游戏写入缓存时失败。</p>
+<h2>六、仍然无法解决时怎么收集信息</h2>
+<p>如果以上步骤都试过仍然黑屏，建议收集以下信息再进一步判断：黑屏出现的具体步骤、是否有声音、最近是否安装或更新过 MOD、驱动或系统更新，以及游戏目录下是否生成了日志文件。BepInEx 的日志通常会记录插件加载失败的原因，对照日志能更快定位问题。</p>
+<p>如果需要联网获取补丁或访问海外资源时网络不稳定，可以参考 <a href="https://xiaoyaog.com/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=lflisen-20261224">逍遥阁</a>。更多 ILLUSION 系列作品的介绍与资料整理，可以访问 <a href="https://illusiong.com/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=lflisen-20261224">illusiong.com</a>。</p>
+<p>总结：AI少女黑屏先看有没有声音、黑在哪一步；有声音优先查分辨率、全屏模式和显卡驱动，没有声音优先查解压完整性、路径、运行库和权限；装 MOD 之后才出现的黑屏，先移走新 MOD 再逐个排查，并结合日志判断插件冲突。</p>
+</body>
+</html>
