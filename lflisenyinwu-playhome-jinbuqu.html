@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PlayHome进不去怎么办？进不去游戏、无法开始新游戏与捏不了脸排查</title>
+<meta name="description" content="PlayHome进不去怎么办？进不去游戏、无法开始新游戏与捏不了脸排查">
+<link rel="canonical" href="https://wailianbot1.github.io/lflisenyinwu-com/lflisenyinwu-playhome-jinbuqu.html">
+<meta name="robots" content="index, follow">
+<style>body{margin:0 auto;max-width:820px;padding:16px;background:#f6f8fb;color:#222;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75}a{color:#1f5fbf}</style>
+</head>
+<body>
+<p><a href="https://wailianbot1.github.io/lflisenyinwu-com/">资料笔记</a></p>
+<h1>PlayHome进不去怎么办？进不去游戏、无法开始新游戏与捏不了脸排查</h1>
+<p>搜索「playhome进不去怎么办」「playhome进不去游戏」「playhome无法开始新游戏」「playhome捏不了脸」「playhome打开没反应」「playhome老是未响应」的玩家，常见的困扰有三类：一是双击程序后没有任何反应，或者窗口闪一下就消失；二是能进入主菜单，但点击开始新游戏后卡住、退回菜单或直接退出；三是进入捏人界面后无法调整脸型，或者捏人界面里看不到人物。本文按「先确认启动入口，再排查新游戏加载，最后排查捏人界面」的顺序，整理一套适用于 Windows 电脑端 PlayHome 的排查思路。</p>
+<p>先说明两点：本文仅为 PC 端 PlayHome 启动与进入问题的排查经验整理，与 ILLUSION、ILLGAMES 无隶属关系；PlayHome 及各类整合版仅 PC、无手机版，即仅支持 PC 电脑端，无手机版/安卓版/iOS版，下文提到的目录、文件与操作都针对 Windows 电脑。</p>
+<p>如果同时遇到其他作品打不开、闪退或黑屏，可以先看 <a href="https://lflisenyinwu.com/guide/ai-shoujo-dabukai/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=lflisen-20261227">AI少女打不开、闪退、黑屏、无限加载怎么办：八步排查</a>。配置偏低导致加载缓慢时，可以参考 <a href="https://lflisenyinwu.com/ranking/peizhi/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=lflisen-20261227">i社游戏配置要求对照：AI少女、Honey Select 2、PlayHome 低配中配高配怎么选</a>。其他作品资料可以从 <a href="https://lflisenyinwu.com/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=lflisen-20261227">i社游戏情报局首页</a> 进入。</p>
+<h2>一、先确认启动的是哪个程序</h2>
+<p>PlayHome 整合版的目录里通常有多个可执行文件，例如游戏本体、启动器、工作室程序和设置工具。进不去时，先确认自己双击的是哪一个：</p>
+<ol><li><strong>游戏本体</strong>：用于进入主菜单、开始新游戏和读取存档。</li><li><strong>启动器</strong>：部分整合版通过启动器选择分辨率、窗口模式或语言，再由启动器调用游戏本体。</li><li><strong>工作室程序</strong>：用于场景编辑，和主游戏是不同的程序。如果想玩主线内容却打开了工作室，会误以为游戏进不去。</li></ol>
+<p>如果目录里有启动器，建议先通过启动器进入，并在启动器里确认分辨率和显示模式设置是否合理。</p>
+<h2>二、PlayHome 打开没反应或进不去游戏</h2>
+<p>双击后没有窗口，或者窗口一闪而过，可以按下面顺序检查：</p>
+<ul><li><strong>检查路径</strong>：游戏路径中如果包含特殊符号，或者目录层级过深，可能导致启动失败。可以把游戏放在层级较浅、名称简单的目录下再试。</li><li><strong>检查是否完整解压</strong>：如果直接在压缩包里运行程序，或者解压过程中断，文件会不完整。需要完整解压后再运行。</li><li><strong>以管理员身份运行</strong>：部分环境下权限不足会导致程序无法写入配置。可以右键程序选择以管理员身份运行。</li><li><strong>检查安全软件</strong>：安全软件可能误拦截游戏程序或插件文件。如果启动后立刻消失，可以查看安全软件的拦截记录，确认是否有文件被隔离。</li><li><strong>检查运行库</strong>：缺少常用运行库时，程序可能无法启动。可以确认系统是否安装了游戏所需的运行库。</li><li><strong>查看任务管理器</strong>：如果进程存在但没有窗口，可能是窗口出现在屏幕外，或者程序仍在后台加载。可以等待一段时间，或结束残留进程后重新启动。</li></ul>
+<h2>三、无法开始新游戏怎么办</h2>
+<p>能进入主菜单，但点击开始新游戏后没有进入，或者卡住、退回菜单，可以这样排查：</p>
+<ol><li><strong>等待加载</strong>：首次开始新游戏时需要读取较多资源，配置较低的电脑可能需要更长时间。先等待一两分钟，观察硬盘指示灯或任务管理器中的磁盘占用。</li><li><strong>检查磁盘空间</strong>：系统盘或游戏所在磁盘空间不足时，游戏可能无法写入临时文件或存档，导致新游戏无法开始。</li><li><strong>检查用户数据目录权限</strong>：游戏需要在用户数据目录中创建文件。如果目录只读，或者被其他程序占用，可能导致新游戏失败。</li><li><strong>尝试读取已有存档</strong>：如果已有存档可以正常读取，而新游戏无法开始，问题可能出在新游戏初始化所需的文件上。可以对比目录是否完整。</li><li><strong>排查插件</strong>：如果是在安装插件之后出现的问题，可以先把最近新增的插件移出，再测试新游戏是否能开始。移动前先备份。</li></ol>
+<h2>四、捏不了脸怎么排查</h2>
+<p>进入捏人界面后无法调整脸型，或者看不到人物，常见原因如下：</p>
+<ul><li><strong>界面没有获得焦点</strong>：先用鼠标点击捏人界面中的角色或选项，确认操作没有被其他窗口拦截。</li><li><strong>人物没有加载出来</strong>：如果捏人界面里看不到人物，先检查人物卡或默认角色文件是否完整，再确认相关外观资源是否齐全。</li><li><strong>分辨率或界面缩放导致滑块显示不全</strong>：窗口被缩放时，部分调节滑块可能被挤出可视区域。可以把分辨率调回常用值，或者切换窗口模式后再试。</li><li><strong>插件冲突</strong>：部分修改捏人界面的插件可能与整合版自带的界面冲突。可以暂时移出最近安装的界面类插件进行对比。</li><li><strong>鼠标或手柄输入异常</strong>：如果连接了手柄，个别情况下输入焦点会落在手柄上。可以先断开手柄，只用鼠标操作。</li></ul>
+<p>人物卡和存档的目录对照，可以参考 <a href="https://lflisenyinwu.com/guide/renwuka/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=lflisen-20261227">i社人物卡放哪里：AI少女、Honey Select、PlayHome 人物卡路径对照</a>。插件安装与冲突排查可以参考 <a href="https://lflisenyinwu.com/guide/bepinex/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=lflisen-20261227">i社 MOD 怎么装、BepInEx 是什么：插件安装与冲突排查</a>。</p>
+<h2>五、老是未响应时的补充检查</h2>
+<p>游戏能进入，但经常弹出未响应，可以补充检查：</p>
+<ol><li>关闭后台占用较高的程序，释放内存。</li><li>在画面设置中适当降低阴影、抗锯齿等选项。</li><li>确认显卡驱动可以正常工作，必要时更新驱动后再测试。</li><li>如果只有进入某个场景时未响应，可以记录具体场景，便于判断是否与该场景资源有关。</li></ol>
+<h2>六、仍然进不去时记录这些信息</h2>
+<p>建议记录：整合版名称、双击的是哪个程序、是否出现错误提示、任务管理器中是否有残留进程、最近是否安装插件或移动过目录，以及问题发生在启动阶段、主菜单阶段还是捏人界面。这些信息能帮助区分启动失败、新游戏加载失败和界面显示异常。</p>
+<p>如果需要联网查找资料或访问海外页面时网络不稳定，可以参考 <a href="https://xiaoyaog.com/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=lflisen-20261227">逍遥阁</a>。更多 ILLUSION 系列作品的介绍与资料整理，可以访问 <a href="https://illusiong.com/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=lflisen-20261227">illusiong.com</a>。</p>
+<p>总结：PlayHome 进不去时，先确认启动的是游戏本体还是启动器，再检查路径、解压完整性、权限、安全软件和运行库；无法开始新游戏时，先等待加载，再检查磁盘空间、用户数据目录权限和最近安装的插件；捏不了脸时，优先检查人物是否加载、界面是否显示完整，以及界面类插件是否冲突。</p>
+</body>
+</html>
